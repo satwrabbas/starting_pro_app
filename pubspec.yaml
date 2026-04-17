@@ -22,7 +22,7 @@ dependencies:
   cloud_storage_api:
     path: packages/cloud_storage_api
   flutter_contacts: ^2.0.0
-  supabase_flutter: ^2.12.0
+  supabase_flutter: ^2.12.4
   telephony: ^0.2.0
 
 dev_dependencies:
